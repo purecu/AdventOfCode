@@ -12,3 +12,9 @@ $answer = $array[0].ID * $array[1].ID * $array[2].ID
 write-host "Top 3 counts: $($array[0].count), $($array[1].count), $($array[2].count)"
 write-host "Top 3 ids: $($array[0].id), $($array[1].id), $($array[2].id)"
 write-host "Top 3 product of ids: $answer"
+
+$array = $array | sort-object -property count 
+$answer = $array[0].ID * $array[1].ID * $array[2].ID
+write-host "Bottom 3 counts: $($array[0].count), $($array[1].count), $($array[2].count)"
+write-host "Bottom 3 ids: $($array[0].id), $($array[1].id), $($array[2].id)"
+write-host "Bottom 3 product of ids: $answer"
